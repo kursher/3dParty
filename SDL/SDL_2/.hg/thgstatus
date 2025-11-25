@@ -1,0 +1,73 @@
+r
+rVisualC/SDL
+rVisualC/SDLmain
+rVisualC/SDLtest
+rXcode
+rXcode-iOS/Demos
+rXcode-iOS/Demos/Demos.xcodeproj
+rXcode-iOS/Demos/data
+rXcode-iOS/Demos/data/bitmapfont
+rXcode-iOS/Demos/data/drums
+rXcode-iOS/Demos/src
+rXcode-iOS/SDL
+rXcode-iOS/SDL/SDL.xcodeproj
+rXcode-iOS/Template/SDL iOS Application
+rXcode-iOS/Template/SDL iOS Application/___PROJECTNAME___.xcodeproj
+rXcode-iOS/Test
+rXcode-iOS/Test/TestiPhoneOS.xcodeproj
+rXcode/SDL
+rXcode/SDL/SDL.xcodeproj
+rXcode/SDL/pkg-support
+rXcode/SDL/pkg-support/devel-resources
+rXcode/SDL/pkg-support/resources
+rXcode/SDLTest/SDLTest.xcodeproj
+rXcode/TemplatesForXcodeLeopard/SDL Application
+rXcode/TemplatesForXcodeLeopard/SDL Application/English.lproj
+rXcode/TemplatesForXcodeLeopard/SDL Application/___PROJECTNAME___.xcodeproj
+rXcode/TemplatesForXcodeLeopard/SDL Cocoa Application
+rXcode/TemplatesForXcodeLeopard/SDL Cocoa Application/English.lproj
+rXcode/TemplatesForXcodeLeopard/SDL Cocoa Application/English.lproj/SDLMain.nib
+rXcode/TemplatesForXcodeLeopard/SDL Cocoa Application/___PROJECTNAME___.xcodeproj
+rXcode/TemplatesForXcodeLeopard/SDL OpenGL Application
+rXcode/TemplatesForXcodeLeopard/SDL OpenGL Application/English.lproj
+rXcode/TemplatesForXcodeLeopard/SDL OpenGL Application/___PROJECTNAME___.xcodeproj
+rXcode/TemplatesForXcodeLeopard/SDL OpenGL Application/atlantis
+rXcode/TemplatesForXcodeSnowLeopard/SDL Application
+rXcode/TemplatesForXcodeSnowLeopard/SDL Application/English.lproj
+rXcode/TemplatesForXcodeSnowLeopard/SDL Application/___PROJECTNAME___.xcodeproj
+rXcode/TemplatesForXcodeSnowLeopard/SDL Cocoa Application
+rXcode/TemplatesForXcodeSnowLeopard/SDL Cocoa Application/English.lproj
+rXcode/TemplatesForXcodeSnowLeopard/SDL Cocoa Application/English.lproj/SDLMain.nib
+rXcode/TemplatesForXcodeSnowLeopard/SDL Cocoa Application/___PROJECTNAME___.xcodeproj
+rXcode/TemplatesForXcodeSnowLeopard/SDL OpenGL Application
+rXcode/TemplatesForXcodeSnowLeopard/SDL OpenGL Application/English.lproj
+rXcode/TemplatesForXcodeSnowLeopard/SDL OpenGL Application/___PROJECTNAME___.xcodeproj
+rXcode/TemplatesForXcodeSnowLeopard/SDL OpenGL Application/atlantis
+rXcode/TemplatesForXcodeTiger/SDL Application
+rXcode/TemplatesForXcodeTiger/SDL Application/English.lproj
+rXcode/TemplatesForXcodeTiger/SDL Application/SDLApp.xcodeproj
+rXcode/TemplatesForXcodeTiger/SDL Cocoa Application
+rXcode/TemplatesForXcodeTiger/SDL Cocoa Application/English.lproj
+rXcode/TemplatesForXcodeTiger/SDL Cocoa Application/English.lproj/SDLMain.nib
+rXcode/TemplatesForXcodeTiger/SDL Cocoa Application/SDLCocoaApp.xcodeproj
+rXcode/TemplatesForXcodeTiger/SDL OpenGL Application
+rXcode/TemplatesForXcodeTiger/SDL OpenGL Application/English.lproj
+rXcode/TemplatesForXcodeTiger/SDL OpenGL Application/SDLOpenGLApp.xcodeproj
+rXcode/TemplatesForXcodeTiger/SDL OpenGL Application/atlantis
+rXcode/XcodeDocSet
+racinclude
+randroid-project
+randroid-project/jni
+randroid-project/jni/src
+randroid-project/res/drawable-hdpi
+randroid-project/res/drawable-mdpi
+randroid-project/res/drawable-xhdpi
+randroid-project/res/drawable-xxhdpi
+randroid-project/res/layout
+randroid-project/res/values
+randroid-project/src/org/libsdl/app
+rbuild-scripts
+rcmake
+rdebian
+rdebian/source
+msrc/video/windows
